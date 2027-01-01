@@ -15,7 +15,7 @@
       "runtime": 90,
       "rating": 8.1,
       "vote_count": 4978,
-      "popularity": 41859.0,
+      "popularity": 41912.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -31,7 +31,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.668987"
+      "imported_at": "2027-01-01T19:21:58.913106"
     },
     {
       "id": 101116,
@@ -48,7 +48,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 3518,
-      "popularity": 38814.0,
+      "popularity": 38876.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -64,7 +64,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.679668"
+      "imported_at": "2027-01-01T19:21:58.927259"
     },
     {
       "id": 100704,
@@ -81,7 +81,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 1776,
-      "popularity": 29752.0,
+      "popularity": 29804.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -97,7 +97,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665079"
+      "imported_at": "2027-01-01T19:21:58.908544"
     },
     {
       "id": 100582,
@@ -114,7 +114,7 @@
       "runtime": 90,
       "rating": 8.3,
       "vote_count": 2057,
-      "popularity": 28911.0,
+      "popularity": 28945.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -130,7 +130,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.663162"
+      "imported_at": "2027-01-01T19:21:58.905699"
     },
     {
       "id": 100811,
@@ -147,7 +147,7 @@
       "runtime": 90,
       "rating": 8.3,
       "vote_count": 2116,
-      "popularity": 28617.0,
+      "popularity": 28662.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -163,7 +163,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.666079"
+      "imported_at": "2027-01-01T19:21:58.909554"
     },
     {
       "id": 101007,
@@ -180,7 +180,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 2409,
-      "popularity": 28221.0,
+      "popularity": 28260.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -196,7 +196,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.668963"
+      "imported_at": "2027-01-01T19:21:58.913059"
     },
     {
       "id": 100700,
@@ -213,7 +213,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 1568,
-      "popularity": 26208.0,
+      "popularity": 26254.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -229,7 +229,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665067"
+      "imported_at": "2027-01-01T19:21:58.908525"
     },
     {
       "id": 101011,
@@ -246,7 +246,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 2368,
-      "popularity": 26086.0,
+      "popularity": 26127.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -262,7 +262,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.668975"
+      "imported_at": "2027-01-01T19:21:58.913090"
     },
     {
       "id": 100778,
@@ -279,7 +279,7 @@
       "runtime": 90,
       "rating": 8.3,
       "vote_count": 2192,
-      "popularity": 25981.0,
+      "popularity": 26035.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -295,7 +295,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665834"
+      "imported_at": "2027-01-01T19:21:58.909238"
     },
     {
       "id": 100896,
@@ -312,7 +312,7 @@
       "runtime": 90,
       "rating": 8.5,
       "vote_count": 3086,
-      "popularity": 25803.0,
+      "popularity": 25836.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -328,7 +328,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.667212"
+      "imported_at": "2027-01-01T19:21:58.910820"
     },
     {
       "id": 101003,
@@ -345,7 +345,7 @@
       "runtime": 90,
       "rating": 8.1,
       "vote_count": 1996,
-      "popularity": 25326.0,
+      "popularity": 25384.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -361,7 +361,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.668951"
+      "imported_at": "2027-01-01T19:21:58.913043"
     },
     {
       "id": 101070,
@@ -378,7 +378,7 @@
       "runtime": 90,
       "rating": 8.0,
       "vote_count": 1303,
-      "popularity": 25109.0,
+      "popularity": 25207.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -394,7 +394,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.675628"
+      "imported_at": "2027-01-01T19:21:58.921916"
     },
     {
       "id": 100732,
@@ -411,7 +411,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 1753,
-      "popularity": 24788.0,
+      "popularity": 24821.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -427,7 +427,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665297"
+      "imported_at": "2027-01-01T19:21:58.908840"
     },
     {
       "id": 101069,
@@ -444,7 +444,7 @@
       "runtime": 90,
       "rating": 8.1,
       "vote_count": 1232,
-      "popularity": 24461.0,
+      "popularity": 24500.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -460,7 +460,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.675616"
+      "imported_at": "2027-01-01T19:21:58.921900"
     },
     {
       "id": 100755,
@@ -477,7 +477,7 @@
       "runtime": 90,
       "rating": 8.4,
       "vote_count": 1834,
-      "popularity": 23610.0,
+      "popularity": 23639.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -493,7 +493,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665679"
+      "imported_at": "2027-01-01T19:21:58.909036"
     },
     {
       "id": 101074,
@@ -510,7 +510,7 @@
       "runtime": 90,
       "rating": 8.0,
       "vote_count": 1385,
-      "popularity": 23506.0,
+      "popularity": 23563.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -526,7 +526,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.675674"
+      "imported_at": "2027-01-01T19:21:58.921981"
     },
     {
       "id": 1148359749,
@@ -542,8 +542,8 @@
       "year": 2026,
       "runtime": 107,
       "rating": 8.8,
-      "vote_count": 1161,
-      "popularity": 23233.0,
+      "vote_count": 1165,
+      "popularity": 23312.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -561,7 +561,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.710439"
+      "imported_at": "2027-01-01T19:21:58.967970"
     },
     {
       "id": 100880,
@@ -578,7 +578,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 2280,
-      "popularity": 22412.0,
+      "popularity": 22446.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -594,7 +594,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.667073"
+      "imported_at": "2027-01-01T19:21:58.910640"
     },
     {
       "id": 100798,
@@ -611,7 +611,7 @@
       "runtime": 90,
       "rating": 8.3,
       "vote_count": 1881,
-      "popularity": 22072.0,
+      "popularity": 22096.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -627,40 +627,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.666007"
-    },
-    {
-      "id": 101096,
-      "type": "movie",
-      "adult": false,
-      "title": "فيلم المحقق كونان 28 - ومضات من الماضي (مترجم)",
-      "original_title": "فيلم المحقق كونان 28 - ومضات من الماضي (مترجم)",
-      "tagline": "أنمي كلاسيكي رائع بجودة عالية",
-      "overview": "في هذا الفيلم، يعود كونان إيدوغاوا ليواجه لغزًا جديدًا يرتبط مباشرة بماضي شخصيات رئيسية في القصة. الأحداث تبدأ مع جريمة غامضة تتعلق بشخص يُعرف بـ\"ذو العين الواحدة\"، حيث تتشابك خيوط القضية مع ذكريات قديمة مرتبطة بالشرطة اليابانية وأحداث لم تُكشف من قبل.\nيظهر في الفيلم عدد كبير من الشخصيات المهمة مثل ران، كوغورو، هايبرا، أكاسا، كازوها، هيجي، فورويا (بورو)، ميواكو ساتو، تاكاجي، ميغوري، كورو دا، وغيرهم.\nالقصة تأخذ منحى أكثر درامية وتشويقًا، حيث يكشف الفيلم عن أسرار من الماضي تؤثر على الحاضر، ويضع كونان أمام تحديات شخصية ومهنية في آن واحد.",
-      "poster": "https://carateen.tv/assets/img/posters/652a02ac-291d-4f8a-8cfa-aa813749c793_cover.webp",
-      "backdrop": "https://carateen.tv/assets/img/posters/4c95d861-c80f-44f5-a9b0-ab3037df8159_cover.webp",
-      "release_date": "2025-01-01",
-      "year": 2025,
-      "runtime": 90,
-      "rating": 8.2,
-      "vote_count": 1603,
-      "popularity": 21190.0,
-      "genres": [
-        "Anime",
-        "Mystery"
-      ],
-      "original_language": "ar",
-      "countries": [
-        "JP",
-        "AR"
-      ],
-      "studios": [],
-      "trailer_youtube_key": null,
-      "cast": [],
-      "featured": true,
-      "enabled": true,
-      "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.678144"
+      "imported_at": "2027-01-01T19:21:58.909446"
     },
     {
       "id": 101072,
@@ -677,7 +644,7 @@
       "runtime": 90,
       "rating": 8.1,
       "vote_count": 1068,
-      "popularity": 21173.0,
+      "popularity": 21221.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -693,7 +660,40 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.675651"
+      "imported_at": "2027-01-01T19:21:58.921948"
+    },
+    {
+      "id": 101096,
+      "type": "movie",
+      "adult": false,
+      "title": "فيلم المحقق كونان 28 - ومضات من الماضي (مترجم)",
+      "original_title": "فيلم المحقق كونان 28 - ومضات من الماضي (مترجم)",
+      "tagline": "أنمي كلاسيكي رائع بجودة عالية",
+      "overview": "في هذا الفيلم، يعود كونان إيدوغاوا ليواجه لغزًا جديدًا يرتبط مباشرة بماضي شخصيات رئيسية في القصة. الأحداث تبدأ مع جريمة غامضة تتعلق بشخص يُعرف بـ\"ذو العين الواحدة\"، حيث تتشابك خيوط القضية مع ذكريات قديمة مرتبطة بالشرطة اليابانية وأحداث لم تُكشف من قبل.\nيظهر في الفيلم عدد كبير من الشخصيات المهمة مثل ران، كوغورو، هايبرا، أكاسا، كازوها، هيجي، فورويا (بورو)، ميواكو ساتو، تاكاجي، ميغوري، كورو دا، وغيرهم.\nالقصة تأخذ منحى أكثر درامية وتشويقًا، حيث يكشف الفيلم عن أسرار من الماضي تؤثر على الحاضر، ويضع كونان أمام تحديات شخصية ومهنية في آن واحد.",
+      "poster": "https://carateen.tv/assets/img/posters/652a02ac-291d-4f8a-8cfa-aa813749c793_cover.webp",
+      "backdrop": "https://carateen.tv/assets/img/posters/4c95d861-c80f-44f5-a9b0-ab3037df8159_cover.webp",
+      "release_date": "2025-01-01",
+      "year": 2025,
+      "runtime": 90,
+      "rating": 8.2,
+      "vote_count": 1603,
+      "popularity": 21216.0,
+      "genres": [
+        "Anime",
+        "Mystery"
+      ],
+      "original_language": "ar",
+      "countries": [
+        "JP",
+        "AR"
+      ],
+      "studios": [],
+      "trailer_youtube_key": null,
+      "cast": [],
+      "featured": true,
+      "enabled": true,
+      "tmdb_url": null,
+      "imported_at": "2027-01-01T19:21:58.925238"
     },
     {
       "id": 101071,
@@ -710,7 +710,7 @@
       "runtime": 90,
       "rating": 7.9,
       "vote_count": 1328,
-      "popularity": 20921.0,
+      "popularity": 20985.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -726,7 +726,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.675641"
+      "imported_at": "2027-01-01T19:21:58.921934"
     },
     {
       "id": 101140,
@@ -743,7 +743,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 1443,
-      "popularity": 20432.0,
+      "popularity": 20501.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -759,7 +759,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.681520"
+      "imported_at": "2027-01-01T19:21:58.929807"
     },
     {
       "id": 101139,
@@ -776,7 +776,7 @@
       "runtime": 90,
       "rating": 8.0,
       "vote_count": 1308,
-      "popularity": 18918.0,
+      "popularity": 18980.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -792,7 +792,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.681509"
+      "imported_at": "2027-01-01T19:21:58.929791"
     },
     {
       "id": 101073,
@@ -809,7 +809,7 @@
       "runtime": 90,
       "rating": 8.1,
       "vote_count": 1090,
-      "popularity": 18094.0,
+      "popularity": 18132.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -825,7 +825,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.675663"
+      "imported_at": "2027-01-01T19:21:58.921964"
     },
     {
       "id": 100876,
@@ -842,7 +842,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 1445,
-      "popularity": 17302.0,
+      "popularity": 17331.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -858,7 +858,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.667042"
+      "imported_at": "2027-01-01T19:21:58.910607"
     },
     {
       "id": 200447,
@@ -874,8 +874,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 799,
-      "popularity": 15984.0,
+      "vote_count": 800,
+      "popularity": 16015.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -893,7 +893,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.692152"
+      "imported_at": "2027-01-01T19:21:58.943922"
     },
     {
       "id": 200397,
@@ -909,8 +909,8 @@
       "year": 2024,
       "runtime": 75,
       "rating": 8.8,
-      "vote_count": 727,
-      "popularity": 14558.0,
+      "vote_count": 729,
+      "popularity": 14599.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -928,7 +928,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.691316"
+      "imported_at": "2027-01-01T19:21:58.942802"
     },
     {
       "id": 101067,
@@ -945,7 +945,7 @@
       "runtime": 90,
       "rating": 8.1,
       "vote_count": 903,
-      "popularity": 14227.0,
+      "popularity": 14235.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -961,7 +961,42 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.675591"
+      "imported_at": "2027-01-01T19:21:58.921864"
+    },
+    {
+      "id": 1250181639,
+      "type": "movie",
+      "adult": false,
+      "title": "فيلم المحقق كونان 29",
+      "original_title": "فيلم المحقق كونان 29",
+      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
+      "overview": "تظهر دراجة نارية غامضة تُعرف باسم «الشبح الأسود» وتثير الفوضى في شوارع اليابان، لتبدأ مطاردة مليئة بالغموض والإثارة.يتعاون كونان وتشيهايا لكشف هوية سائقها وأسراره، في سباق مع الزمن لكشف الحقيقة",
+      "poster": "https://cdn.spacetoongo.com/9c1d586f-036b-469b-8b08-6861d2e36b0e.jpg",
+      "backdrop": "https://cdn.spacetoongo.com/9f0ffcd9-d079-4646-964c-0798e917f698.jpg",
+      "release_date": "2026-01-01",
+      "year": 2026,
+      "runtime": 108,
+      "rating": 8.8,
+      "vote_count": 708,
+      "popularity": 14170.0,
+      "genres": [
+        "Anime",
+        "Mystery",
+        "Nostalgia",
+        "Spacetoon"
+      ],
+      "original_language": "ar",
+      "countries": [
+        "JP",
+        "AR"
+      ],
+      "studios": [],
+      "trailer_youtube_key": null,
+      "cast": [],
+      "featured": true,
+      "enabled": true,
+      "tmdb_url": null,
+      "imported_at": "2027-01-01T19:21:58.967984"
     },
     {
       "id": 101068,
@@ -978,7 +1013,7 @@
       "runtime": 90,
       "rating": 7.9,
       "vote_count": 789,
-      "popularity": 14134.0,
+      "popularity": 14142.0,
       "genres": [
         "Anime",
         "Mystery"
@@ -994,42 +1029,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.675604"
-    },
-    {
-      "id": 1250181639,
-      "type": "movie",
-      "adult": false,
-      "title": "فيلم المحقق كونان 29",
-      "original_title": "فيلم المحقق كونان 29",
-      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
-      "overview": "تظهر دراجة نارية غامضة تُعرف باسم «الشبح الأسود» وتثير الفوضى في شوارع اليابان، لتبدأ مطاردة مليئة بالغموض والإثارة.يتعاون كونان وتشيهايا لكشف هوية سائقها وأسراره، في سباق مع الزمن لكشف الحقيقة",
-      "poster": "https://cdn.spacetoongo.com/9c1d586f-036b-469b-8b08-6861d2e36b0e.jpg",
-      "backdrop": "https://cdn.spacetoongo.com/9f0ffcd9-d079-4646-964c-0798e917f698.jpg",
-      "release_date": "2026-01-01",
-      "year": 2026,
-      "runtime": 108,
-      "rating": 8.8,
-      "vote_count": 681,
-      "popularity": 13634.0,
-      "genres": [
-        "Anime",
-        "Mystery",
-        "Nostalgia",
-        "Spacetoon"
-      ],
-      "original_language": "ar",
-      "countries": [
-        "JP",
-        "AR"
-      ],
-      "studios": [],
-      "trailer_youtube_key": null,
-      "cast": [],
-      "featured": true,
-      "enabled": true,
-      "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.710449"
+      "imported_at": "2027-01-01T19:21:58.921882"
     },
     {
       "id": 200791,
@@ -1045,8 +1045,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 645,
-      "popularity": 12905.0,
+      "vote_count": 646,
+      "popularity": 12924.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1064,7 +1064,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699860"
+      "imported_at": "2027-01-01T19:21:58.953970"
     },
     {
       "id": 200461,
@@ -1080,8 +1080,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 596,
-      "popularity": 11937.0,
+      "vote_count": 597,
+      "popularity": 11954.0,
       "genres": [
         "Adventure",
         "Anime",
@@ -1100,7 +1100,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.692481"
+      "imported_at": "2027-01-01T19:21:58.944375"
     },
     {
       "id": 200491,
@@ -1116,8 +1116,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 558,
-      "popularity": 11170.0,
+      "vote_count": 559,
+      "popularity": 11187.0,
       "genres": [
         "Adventure",
         "Anime",
@@ -1136,7 +1136,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.693082"
+      "imported_at": "2027-01-01T19:21:58.945175"
     },
     {
       "id": 200260,
@@ -1152,8 +1152,8 @@
       "year": 2024,
       "runtime": 75,
       "rating": 8.8,
-      "vote_count": 545,
-      "popularity": 10917.0,
+      "vote_count": 546,
+      "popularity": 10931.0,
       "genres": [
         "Adventure",
         "Anime",
@@ -1172,7 +1172,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.687854"
+      "imported_at": "2027-01-01T19:21:58.938194"
     },
     {
       "id": 200497,
@@ -1188,8 +1188,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 508,
-      "popularity": 10164.0,
+      "vote_count": 509,
+      "popularity": 10195.0,
       "genres": [
         "Adventure",
         "Anime",
@@ -1208,7 +1208,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.693122"
+      "imported_at": "2027-01-01T19:21:58.945226"
     },
     {
       "id": 100995,
@@ -1225,7 +1225,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 782,
-      "popularity": 10149.0,
+      "popularity": 10169.0,
       "genres": [
         "Anime"
       ],
@@ -1240,7 +1240,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.668927"
+      "imported_at": "2027-01-01T19:21:58.913010"
     },
     {
       "id": 200439,
@@ -1256,8 +1256,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 502,
-      "popularity": 10057.0,
+      "vote_count": 503,
+      "popularity": 10068.0,
       "genres": [
         "Adventure",
         "Anime",
@@ -1276,7 +1276,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.691827"
+      "imported_at": "2027-01-01T19:21:58.943502"
     },
     {
       "id": 200573,
@@ -1293,7 +1293,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 499,
-      "popularity": 9982.0,
+      "popularity": 9996.0,
       "genres": [
         "Adventure",
         "Anime",
@@ -1312,7 +1312,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.695223"
+      "imported_at": "2027-01-01T19:21:58.947932"
     },
     {
       "id": 200495,
@@ -1328,8 +1328,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 453,
-      "popularity": 9075.0,
+      "vote_count": 454,
+      "popularity": 9088.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1347,7 +1347,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.693110"
+      "imported_at": "2027-01-01T19:21:58.945209"
     },
     {
       "id": 201043,
@@ -1364,7 +1364,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 431,
-      "popularity": 8625.0,
+      "popularity": 8634.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1382,7 +1382,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.705905"
+      "imported_at": "2027-01-01T19:21:58.961997"
     },
     {
       "id": 200785,
@@ -1398,8 +1398,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 428,
-      "popularity": 8573.0,
+      "vote_count": 429,
+      "popularity": 8590.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1417,7 +1417,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699848"
+      "imported_at": "2027-01-01T19:21:58.953955"
     },
     {
       "id": 100991,
@@ -1434,7 +1434,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 813,
-      "popularity": 8332.0,
+      "popularity": 8343.0,
       "genres": [
         "Anime"
       ],
@@ -1449,7 +1449,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.668901"
+      "imported_at": "2027-01-01T19:21:58.912973"
     },
     {
       "id": 200823,
@@ -1466,7 +1466,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 411,
-      "popularity": 8227.0,
+      "popularity": 8237.0,
       "genres": [
         "Anime",
         "Mecha",
@@ -1486,7 +1486,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.700235"
+      "imported_at": "2027-01-01T19:21:58.954465"
     },
     {
       "id": 200001,
@@ -1502,8 +1502,8 @@
       "year": 2026,
       "runtime": 110,
       "rating": 8.8,
-      "vote_count": 405,
-      "popularity": 8117.0,
+      "vote_count": 408,
+      "popularity": 8160.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1521,7 +1521,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.681705"
+      "imported_at": "2027-01-01T19:21:58.930043"
     },
     {
       "id": 200493,
@@ -1537,8 +1537,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 391,
-      "popularity": 7832.0,
+      "vote_count": 392,
+      "popularity": 7843.0,
       "genres": [
         "Adventure",
         "Anime",
@@ -1557,7 +1557,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.693095"
+      "imported_at": "2027-01-01T19:21:58.945192"
     },
     {
       "id": 200043,
@@ -1573,8 +1573,8 @@
       "year": 2026,
       "runtime": 110,
       "rating": 8.8,
-      "vote_count": 387,
-      "popularity": 7756.0,
+      "vote_count": 389,
+      "popularity": 7797.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1592,7 +1592,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.681755"
+      "imported_at": "2027-01-01T19:21:58.930119"
     },
     {
       "id": 101133,
@@ -1609,7 +1609,7 @@
       "runtime": 90,
       "rating": 8.1,
       "vote_count": 403,
-      "popularity": 7691.0,
+      "popularity": 7703.0,
       "genres": [
         "Anime"
       ],
@@ -1624,7 +1624,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.681180"
+      "imported_at": "2027-01-01T19:21:58.929353"
     },
     {
       "id": 200735,
@@ -1640,8 +1640,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 373,
-      "popularity": 7475.0,
+      "vote_count": 374,
+      "popularity": 7483.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1659,7 +1659,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.698867"
+      "imported_at": "2027-01-01T19:21:58.952654"
     },
     {
       "id": 200867,
@@ -1675,8 +1675,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 364,
-      "popularity": 7289.0,
+      "vote_count": 365,
+      "popularity": 7313.0,
       "genres": [
         "Action",
         "Anime",
@@ -1696,7 +1696,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.701013"
+      "imported_at": "2027-01-01T19:21:58.955482"
     },
     {
       "id": 201175,
@@ -1712,8 +1712,8 @@
       "year": 2025,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 359,
-      "popularity": 7199.0,
+      "vote_count": 360,
+      "popularity": 7209.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -1731,7 +1731,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.707312"
+      "imported_at": "2027-01-01T19:21:58.963885"
     },
     {
       "id": 200765,
@@ -1748,7 +1748,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 358,
-      "popularity": 7168.0,
+      "popularity": 7177.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1766,7 +1766,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699447"
+      "imported_at": "2027-01-01T19:21:58.953448"
     },
     {
       "id": 200775,
@@ -1783,7 +1783,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 347,
-      "popularity": 6947.0,
+      "popularity": 6957.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1801,7 +1801,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699634"
+      "imported_at": "2027-01-01T19:21:58.953695"
     },
     {
       "id": 100999,
@@ -1818,7 +1818,7 @@
       "runtime": 90,
       "rating": 8.0,
       "vote_count": 536,
-      "popularity": 6716.0,
+      "popularity": 6728.0,
       "genres": [
         "Anime"
       ],
@@ -1833,7 +1833,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.668938"
+      "imported_at": "2027-01-01T19:21:58.913025"
     },
     {
       "id": 100987,
@@ -1850,7 +1850,7 @@
       "runtime": 90,
       "rating": 7.7,
       "vote_count": 449,
-      "popularity": 6655.0,
+      "popularity": 6667.0,
       "genres": [
         "Anime"
       ],
@@ -1865,7 +1865,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.668913"
+      "imported_at": "2027-01-01T19:21:58.912989"
     },
     {
       "id": 200035,
@@ -1881,8 +1881,8 @@
       "year": 2026,
       "runtime": 110,
       "rating": 8.8,
-      "vote_count": 320,
-      "popularity": 6413.0,
+      "vote_count": 322,
+      "popularity": 6449.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1900,7 +1900,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.681722"
+      "imported_at": "2027-01-01T19:21:58.930074"
     },
     {
       "id": 200041,
@@ -1916,8 +1916,8 @@
       "year": 2026,
       "runtime": 109,
       "rating": 8.8,
-      "vote_count": 310,
-      "popularity": 6216.0,
+      "vote_count": 312,
+      "popularity": 6242.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1935,7 +1935,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.681745"
+      "imported_at": "2027-01-01T19:21:58.930107"
     },
     {
       "id": 154426995,
@@ -1951,8 +1951,8 @@
       "year": 2026,
       "runtime": 114,
       "rating": 8.8,
-      "vote_count": 306,
-      "popularity": 6138.0,
+      "vote_count": 308,
+      "popularity": 6162.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -1970,7 +1970,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.710398"
+      "imported_at": "2027-01-01T19:21:58.967907"
     },
     {
       "id": 100803,
@@ -1987,7 +1987,7 @@
       "runtime": 90,
       "rating": 8.4,
       "vote_count": 479,
-      "popularity": 5983.0,
+      "popularity": 5993.0,
       "genres": [
         "Anime"
       ],
@@ -2002,7 +2002,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.666018"
+      "imported_at": "2027-01-01T19:21:58.909462"
     },
     {
       "id": 969701286,
@@ -2018,8 +2018,8 @@
       "year": 2026,
       "runtime": 104,
       "rating": 8.8,
-      "vote_count": 295,
-      "popularity": 5913.0,
+      "vote_count": 296,
+      "popularity": 5935.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -2037,7 +2037,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.710429"
+      "imported_at": "2027-01-01T19:21:58.967953"
     },
     {
       "id": 100884,
@@ -2054,7 +2054,7 @@
       "runtime": 90,
       "rating": 8.4,
       "vote_count": 504,
-      "popularity": 5569.0,
+      "popularity": 5583.0,
       "genres": [
         "Anime"
       ],
@@ -2069,7 +2069,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.667054"
+      "imported_at": "2027-01-01T19:21:58.910623"
     },
     {
       "id": 200395,
@@ -2085,8 +2085,8 @@
       "year": 2024,
       "runtime": 75,
       "rating": 8.8,
-      "vote_count": 273,
-      "popularity": 5477.0,
+      "vote_count": 274,
+      "popularity": 5484.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -2104,7 +2104,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.691303"
+      "imported_at": "2027-01-01T19:21:58.942785"
     },
     {
       "id": 200847,
@@ -2121,7 +2121,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 253,
-      "popularity": 5066.0,
+      "popularity": 5076.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -2138,7 +2138,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.700626"
+      "imported_at": "2027-01-01T19:21:58.954986"
     },
     {
       "id": 200771,
@@ -2154,8 +2154,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 251,
-      "popularity": 5035.0,
+      "vote_count": 252,
+      "popularity": 5044.0,
       "genres": [
         "Anime",
         "Drama",
@@ -2175,7 +2175,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699610"
+      "imported_at": "2027-01-01T19:21:58.953663"
     },
     {
       "id": 2099113353,
@@ -2191,8 +2191,8 @@
       "year": 2026,
       "runtime": 108,
       "rating": 8.8,
-      "vote_count": 248,
-      "popularity": 4965.0,
+      "vote_count": 249,
+      "popularity": 4986.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -2210,7 +2210,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.710494"
+      "imported_at": "2027-01-01T19:21:58.968075"
     },
     {
       "id": 608042310,
@@ -2226,8 +2226,8 @@
       "year": 2026,
       "runtime": 92,
       "rating": 8.8,
-      "vote_count": 225,
-      "popularity": 4506.0,
+      "vote_count": 226,
+      "popularity": 4527.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -2244,7 +2244,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.710419"
+      "imported_at": "2027-01-01T19:21:58.967940"
     },
     {
       "id": 100728,
@@ -2261,7 +2261,7 @@
       "runtime": 90,
       "rating": 8.1,
       "vote_count": 294,
-      "popularity": 4418.0,
+      "popularity": 4425.0,
       "genres": [
         "Anime"
       ],
@@ -2276,7 +2276,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665286"
+      "imported_at": "2027-01-01T19:21:58.908824"
     },
     {
       "id": 101110,
@@ -2293,7 +2293,7 @@
       "runtime": 90,
       "rating": 7.8,
       "vote_count": 176,
-      "popularity": 4346.0,
+      "popularity": 4352.0,
       "genres": [
         "Anime"
       ],
@@ -2308,7 +2308,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.679206"
+      "imported_at": "2027-01-01T19:21:58.926798"
     },
     {
       "id": 200236,
@@ -2324,8 +2324,8 @@
       "year": 2024,
       "runtime": 75,
       "rating": 8.8,
-      "vote_count": 208,
-      "popularity": 4178.0,
+      "vote_count": 209,
+      "popularity": 4182.0,
       "genres": [
         "Adventure",
         "Anime",
@@ -2344,7 +2344,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.686524"
+      "imported_at": "2027-01-01T19:21:58.936421"
     },
     {
       "id": 200237,
@@ -2361,7 +2361,7 @@
       "runtime": 75,
       "rating": 8.8,
       "vote_count": 196,
-      "popularity": 3931.0,
+      "popularity": 3936.0,
       "genres": [
         "Adventure",
         "Anime",
@@ -2380,7 +2380,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.686538"
+      "imported_at": "2027-01-01T19:21:58.936437"
     },
     {
       "id": 100010,
@@ -2397,7 +2397,7 @@
       "runtime": 90,
       "rating": 7.8,
       "vote_count": 207,
-      "popularity": 3837.0,
+      "popularity": 3842.0,
       "genres": [
         "Anime"
       ],
@@ -2412,39 +2412,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.652173"
-    },
-    {
-      "id": 101103,
-      "type": "movie",
-      "adult": false,
-      "title": "أجنحة كاندام : الحرية",
-      "original_title": "أجنحة كاندام : الحرية",
-      "tagline": "أنمي كلاسيكي رائع بجودة عالية",
-      "overview": "تدور أحداث الفيلم في العصر الكوني (Cosmic Era)، بعد نهاية أحداث Gundam SEED Destiny. يعود البطل كئرا ياماتو إلى ساحة المعركة، هذه المرة كعضو في منظمة جديدة تُدعى \"كومباس\" (COMPASS)، التي تسعى للحفاظ على السلام العالمي بعد سلسلة من الحروب المدمرة.\nلكن السلام الهش يتعرض للتهديد من قبل دولة جديدة تُدعى \"فانتوم\"، بقيادة شخصية غامضة تُدعى أوول كراوس، الذي يمتلك طموحات خطيرة لإعادة تشكيل العالم.\nيجد كئرا نفسه مضطرًا للعودة إلى قمرة القيادة في وحدة Strike Freedom Gundam، إلى جانب رفاقه القدامى مثل لاكوس كلاين، شين أسوكا، آثورن زالا، ولونا ماريا، في مواجهة مصيرية تحدد مستقبل البشرية.\nالفيلم يتميز بمشاهد قتال فضائية مذهلة، تصميمات ميكا جديدة، وتطورات درامية عاطفية بين الشخصيات، مع لمسة فلسفية حول معنى الحرية والسلام.",
-      "poster": "https://carateen.tv/assets/img/posters/a592d77e-0b5d-43d7-863d-fb809634fe08_cover.webp",
-      "backdrop": "https://carateen.tv/assets/img/posters/322795f3-8090-4c7a-9fc8-bf315d36e255_cover.webp",
-      "release_date": "2024-01-01",
-      "year": 2024,
-      "runtime": 90,
-      "rating": 8.0,
-      "vote_count": 277,
-      "popularity": 3558.0,
-      "genres": [
-        "Anime"
-      ],
-      "original_language": "ar",
-      "countries": [
-        "JP",
-        "AR"
-      ],
-      "studios": [],
-      "trailer_youtube_key": null,
-      "cast": [],
-      "featured": true,
-      "enabled": true,
-      "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.678857"
+      "imported_at": "2027-01-01T19:21:58.890772"
     },
     {
       "id": 100151,
@@ -2461,7 +2429,7 @@
       "runtime": 90,
       "rating": 7.7,
       "vote_count": 242,
-      "popularity": 3553.0,
+      "popularity": 3561.0,
       "genres": [
         "Anime"
       ],
@@ -2476,7 +2444,39 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.654357"
+      "imported_at": "2027-01-01T19:21:58.893709"
+    },
+    {
+      "id": 101103,
+      "type": "movie",
+      "adult": false,
+      "title": "أجنحة كاندام : الحرية",
+      "original_title": "أجنحة كاندام : الحرية",
+      "tagline": "أنمي كلاسيكي رائع بجودة عالية",
+      "overview": "تدور أحداث الفيلم في العصر الكوني (Cosmic Era)، بعد نهاية أحداث Gundam SEED Destiny. يعود البطل كئرا ياماتو إلى ساحة المعركة، هذه المرة كعضو في منظمة جديدة تُدعى \"كومباس\" (COMPASS)، التي تسعى للحفاظ على السلام العالمي بعد سلسلة من الحروب المدمرة.\nلكن السلام الهش يتعرض للتهديد من قبل دولة جديدة تُدعى \"فانتوم\"، بقيادة شخصية غامضة تُدعى أوول كراوس، الذي يمتلك طموحات خطيرة لإعادة تشكيل العالم.\nيجد كئرا نفسه مضطرًا للعودة إلى قمرة القيادة في وحدة Strike Freedom Gundam، إلى جانب رفاقه القدامى مثل لاكوس كلاين، شين أسوكا، آثورن زالا، ولونا ماريا، في مواجهة مصيرية تحدد مستقبل البشرية.\nالفيلم يتميز بمشاهد قتال فضائية مذهلة، تصميمات ميكا جديدة، وتطورات درامية عاطفية بين الشخصيات، مع لمسة فلسفية حول معنى الحرية والسلام.",
+      "poster": "https://carateen.tv/assets/img/posters/a592d77e-0b5d-43d7-863d-fb809634fe08_cover.webp",
+      "backdrop": "https://carateen.tv/assets/img/posters/322795f3-8090-4c7a-9fc8-bf315d36e255_cover.webp",
+      "release_date": "2024-01-01",
+      "year": 2024,
+      "runtime": 90,
+      "rating": 8.0,
+      "vote_count": 277,
+      "popularity": 3559.0,
+      "genres": [
+        "Anime"
+      ],
+      "original_language": "ar",
+      "countries": [
+        "JP",
+        "AR"
+      ],
+      "studios": [],
+      "trailer_youtube_key": null,
+      "cast": [],
+      "featured": true,
+      "enabled": true,
+      "tmdb_url": null,
+      "imported_at": "2027-01-01T19:21:58.926331"
     },
     {
       "id": 100746,
@@ -2493,7 +2493,7 @@
       "runtime": 90,
       "rating": 7.9,
       "vote_count": 246,
-      "popularity": 3436.0,
+      "popularity": 3441.0,
       "genres": [
         "Anime"
       ],
@@ -2508,7 +2508,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665333"
+      "imported_at": "2027-01-01T19:21:58.908889"
     },
     {
       "id": 100767,
@@ -2525,7 +2525,7 @@
       "runtime": 90,
       "rating": 6.6,
       "vote_count": 219,
-      "popularity": 3379.0,
+      "popularity": 3383.0,
       "genres": [
         "Anime"
       ],
@@ -2540,7 +2540,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665810"
+      "imported_at": "2027-01-01T19:21:58.909191"
     },
     {
       "id": 201183,
@@ -2557,7 +2557,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 165,
-      "popularity": 3303.0,
+      "popularity": 3306.0,
       "genres": [
         "Adventure",
         "Anime",
@@ -2575,7 +2575,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.707449"
+      "imported_at": "2027-01-01T19:21:58.964074"
     },
     {
       "id": 200793,
@@ -2591,8 +2591,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 163,
-      "popularity": 3274.0,
+      "vote_count": 164,
+      "popularity": 3282.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -2610,7 +2610,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699872"
+      "imported_at": "2027-01-01T19:21:58.953986"
     },
     {
       "id": 1582249768,
@@ -2627,7 +2627,7 @@
       "runtime": 102,
       "rating": 8.8,
       "vote_count": 155,
-      "popularity": 3104.0,
+      "popularity": 3116.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -2645,7 +2645,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.710459"
+      "imported_at": "2027-01-01T19:21:58.968012"
     },
     {
       "id": 200767,
@@ -2662,7 +2662,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 141,
-      "popularity": 2820.0,
+      "popularity": 2825.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -2680,7 +2680,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699461"
+      "imported_at": "2027-01-01T19:21:58.953464"
     },
     {
       "id": 201017,
@@ -2696,8 +2696,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 140,
-      "popularity": 2819.0,
+      "vote_count": 141,
+      "popularity": 2823.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -2715,7 +2715,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.705698"
+      "imported_at": "2027-01-01T19:21:58.961740"
     },
     {
       "id": 200917,
@@ -2732,7 +2732,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 130,
-      "popularity": 2605.0,
+      "popularity": 2608.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -2749,7 +2749,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.702639"
+      "imported_at": "2027-01-01T19:21:58.957648"
     },
     {
       "id": 200737,
@@ -2766,7 +2766,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 123,
-      "popularity": 2467.0,
+      "popularity": 2469.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -2784,7 +2784,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.698884"
+      "imported_at": "2027-01-01T19:21:58.952673"
     },
     {
       "id": 200037,
@@ -2801,7 +2801,7 @@
       "runtime": 87,
       "rating": 8.8,
       "vote_count": 121,
-      "popularity": 2428.0,
+      "popularity": 2432.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -2819,7 +2819,75 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.681736"
+      "imported_at": "2027-01-01T19:21:58.930093"
+    },
+    {
+      "id": 200905,
+      "type": "movie",
+      "adult": false,
+      "title": "كوروكو كرة السلة فيلم 3 : أبرز أحداث كأس الشتاء - العبور",
+      "original_title": "كوروكو كرة السلة فيلم 3 : أبرز أحداث كأس الشتاء - العبور",
+      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
+      "overview": "المباراة الحاسمة والأشد اقتربت، وفريق سيرين على أتم الاستعداد لعبور التحديات الكبيرة التي تفرضها دفاعات راكوزان الشرسة ،والسبيل الوحيد للفوز من خلال واصلة القتال حتى اللحظة الأخيرة.",
+      "poster": "https://cdn.spacetoongo.com/a317d6ac-d040-4c15-bcdb-8e4c286d6d6f.jpg",
+      "backdrop": "https://cdn.spacetoongo.com/4664406d-6afc-44d6-89e7-21ffe45079ec.jpg",
+      "release_date": "2025-01-01",
+      "year": 2025,
+      "runtime": 90,
+      "rating": 8.8,
+      "vote_count": 121,
+      "popularity": 2427.0,
+      "genres": [
+        "Anime",
+        "Nostalgia",
+        "Spacetoon"
+      ],
+      "original_language": "ar",
+      "countries": [
+        "JP",
+        "AR"
+      ],
+      "studios": [],
+      "trailer_youtube_key": null,
+      "cast": [],
+      "featured": false,
+      "enabled": true,
+      "tmdb_url": null,
+      "imported_at": "2027-01-01T19:21:58.956926"
+    },
+    {
+      "id": 200825,
+      "type": "movie",
+      "adult": false,
+      "title": "Conan movie 8 |Illusionist of the Silver Sky- مترجم- مخادع السماء الفضية",
+      "original_title": "Conan movie 8 |Illusionist of the Silver Sky- مترجم- مخادع السماء الفضية",
+      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
+      "overview": "يحلق كايتو من جديد في سماءِ عالمِ الجريمة مُخطراً بسرقة الجوهرة الثمينة ،وجريمة على متن الطائرة تودي لمسار مخيف تهدد حياة الجميع ، ولكن لا مستحيل في معجم المتحري الصغير!",
+      "poster": "https://cdn.spacetoongo.com/images/e5e4b-sub-11.jpg",
+      "backdrop": "https://cdn.spacetoongo.com/images/ce593-show-cover-mobile.jpg",
+      "release_date": "2024-01-01",
+      "year": 2024,
+      "runtime": 90,
+      "rating": 8.8,
+      "vote_count": 121,
+      "popularity": 2426.0,
+      "genres": [
+        "Anime",
+        "Nostalgia",
+        "Spacetoon"
+      ],
+      "original_language": "ar",
+      "countries": [
+        "JP",
+        "AR"
+      ],
+      "studios": [],
+      "trailer_youtube_key": null,
+      "cast": [],
+      "featured": false,
+      "enabled": true,
+      "tmdb_url": null,
+      "imported_at": "2027-01-01T19:21:58.954481"
     },
     {
       "id": 200865,
@@ -2854,75 +2922,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.701001"
-    },
-    {
-      "id": 200825,
-      "type": "movie",
-      "adult": false,
-      "title": "Conan movie 8 |Illusionist of the Silver Sky- مترجم- مخادع السماء الفضية",
-      "original_title": "Conan movie 8 |Illusionist of the Silver Sky- مترجم- مخادع السماء الفضية",
-      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
-      "overview": "يحلق كايتو من جديد في سماءِ عالمِ الجريمة مُخطراً بسرقة الجوهرة الثمينة ،وجريمة على متن الطائرة تودي لمسار مخيف تهدد حياة الجميع ، ولكن لا مستحيل في معجم المتحري الصغير!",
-      "poster": "https://cdn.spacetoongo.com/images/e5e4b-sub-11.jpg",
-      "backdrop": "https://cdn.spacetoongo.com/images/ce593-show-cover-mobile.jpg",
-      "release_date": "2024-01-01",
-      "year": 2024,
-      "runtime": 90,
-      "rating": 8.8,
-      "vote_count": 121,
-      "popularity": 2424.0,
-      "genres": [
-        "Anime",
-        "Nostalgia",
-        "Spacetoon"
-      ],
-      "original_language": "ar",
-      "countries": [
-        "JP",
-        "AR"
-      ],
-      "studios": [],
-      "trailer_youtube_key": null,
-      "cast": [],
-      "featured": false,
-      "enabled": true,
-      "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.700247"
-    },
-    {
-      "id": 200905,
-      "type": "movie",
-      "adult": false,
-      "title": "كوروكو كرة السلة فيلم 3 : أبرز أحداث كأس الشتاء - العبور",
-      "original_title": "كوروكو كرة السلة فيلم 3 : أبرز أحداث كأس الشتاء - العبور",
-      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
-      "overview": "المباراة الحاسمة والأشد اقتربت، وفريق سيرين على أتم الاستعداد لعبور التحديات الكبيرة التي تفرضها دفاعات راكوزان الشرسة ،والسبيل الوحيد للفوز من خلال واصلة القتال حتى اللحظة الأخيرة.",
-      "poster": "https://cdn.spacetoongo.com/a317d6ac-d040-4c15-bcdb-8e4c286d6d6f.jpg",
-      "backdrop": "https://cdn.spacetoongo.com/4664406d-6afc-44d6-89e7-21ffe45079ec.jpg",
-      "release_date": "2025-01-01",
-      "year": 2025,
-      "runtime": 90,
-      "rating": 8.8,
-      "vote_count": 121,
-      "popularity": 2421.0,
-      "genres": [
-        "Anime",
-        "Nostalgia",
-        "Spacetoon"
-      ],
-      "original_language": "ar",
-      "countries": [
-        "JP",
-        "AR"
-      ],
-      "studios": [],
-      "trailer_youtube_key": null,
-      "cast": [],
-      "featured": false,
-      "enabled": true,
-      "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.702109"
+      "imported_at": "2027-01-01T19:21:58.955467"
     },
     {
       "id": 200831,
@@ -2939,7 +2939,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 114,
-      "popularity": 2291.0,
+      "popularity": 2292.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -2957,7 +2957,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.700375"
+      "imported_at": "2027-01-01T19:21:58.954647"
     },
     {
       "id": 200909,
@@ -2974,7 +2974,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 112,
-      "popularity": 2246.0,
+      "popularity": 2248.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -2991,7 +2991,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.702131"
+      "imported_at": "2027-01-01T19:21:58.956958"
     },
     {
       "id": 200795,
@@ -3008,7 +3008,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 107,
-      "popularity": 2149.0,
+      "popularity": 2152.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3025,7 +3025,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699883"
+      "imported_at": "2027-01-01T19:21:58.954002"
     },
     {
       "id": 200799,
@@ -3042,7 +3042,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 102,
-      "popularity": 2055.0,
+      "popularity": 2058.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3059,7 +3059,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699904"
+      "imported_at": "2027-01-01T19:21:58.954029"
     },
     {
       "id": 200301,
@@ -3076,7 +3076,7 @@
       "runtime": 75,
       "rating": 8.8,
       "vote_count": 100,
-      "popularity": 2006.0,
+      "popularity": 2008.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3093,7 +3093,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.689059"
+      "imported_at": "2027-01-01T19:21:58.939784"
     },
     {
       "id": 100016,
@@ -3110,7 +3110,7 @@
       "runtime": 90,
       "rating": 8.4,
       "vote_count": 127,
-      "popularity": 1842.0,
+      "popularity": 1845.0,
       "genres": [
         "Anime"
       ],
@@ -3125,7 +3125,7 @@
       "featured": true,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.652194"
+      "imported_at": "2027-01-01T19:21:58.890797"
     },
     {
       "id": 200961,
@@ -3142,7 +3142,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 89,
-      "popularity": 1793.0,
+      "popularity": 1795.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3159,7 +3159,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.704517"
+      "imported_at": "2027-01-01T19:21:58.960182"
     },
     {
       "id": 200047,
@@ -3175,8 +3175,8 @@
       "year": 2026,
       "runtime": 120,
       "rating": 8.8,
-      "vote_count": 85,
-      "popularity": 1719.0,
+      "vote_count": 86,
+      "popularity": 1724.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3193,7 +3193,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.681766"
+      "imported_at": "2027-01-01T19:21:58.930134"
     },
     {
       "id": 201169,
@@ -3227,7 +3227,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.707284"
+      "imported_at": "2027-01-01T19:21:58.963848"
     },
     {
       "id": 100449,
@@ -3244,7 +3244,7 @@
       "runtime": 90,
       "rating": 8.2,
       "vote_count": 69,
-      "popularity": 1553.0,
+      "popularity": 1555.0,
       "genres": [
         "Anime"
       ],
@@ -3259,7 +3259,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.658566"
+      "imported_at": "2027-01-01T19:21:58.899432"
     },
     {
       "id": 200284,
@@ -3275,8 +3275,8 @@
       "year": 2024,
       "runtime": 75,
       "rating": 8.8,
-      "vote_count": 76,
-      "popularity": 1538.0,
+      "vote_count": 77,
+      "popularity": 1542.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3293,7 +3293,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.688763"
+      "imported_at": "2027-01-01T19:21:58.939415"
     },
     {
       "id": 200303,
@@ -3310,7 +3310,7 @@
       "runtime": 75,
       "rating": 8.8,
       "vote_count": 75,
-      "popularity": 1513.0,
+      "popularity": 1516.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3327,7 +3327,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.689072"
+      "imported_at": "2027-01-01T19:21:58.939800"
     },
     {
       "id": 200949,
@@ -3344,7 +3344,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 74,
-      "popularity": 1495.0,
+      "popularity": 1496.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3361,7 +3361,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.703396"
+      "imported_at": "2027-01-01T19:21:58.958657"
     },
     {
       "id": 200845,
@@ -3378,7 +3378,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 73,
-      "popularity": 1467.0,
+      "popularity": 1471.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3396,7 +3396,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.700617"
+      "imported_at": "2027-01-01T19:21:58.954973"
     },
     {
       "id": 200279,
@@ -3412,8 +3412,8 @@
       "year": 2024,
       "runtime": 75,
       "rating": 8.8,
-      "vote_count": 72,
-      "popularity": 1458.0,
+      "vote_count": 73,
+      "popularity": 1462.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3430,7 +3430,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.688584"
+      "imported_at": "2027-01-01T19:21:58.939165"
     },
     {
       "id": 200773,
@@ -3447,7 +3447,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 72,
-      "popularity": 1451.0,
+      "popularity": 1455.0,
       "genres": [
         "Anime",
         "Mystery",
@@ -3465,7 +3465,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699622"
+      "imported_at": "2027-01-01T19:21:58.953680"
     },
     {
       "id": 200895,
@@ -3481,8 +3481,8 @@
       "year": 2024,
       "runtime": 90,
       "rating": 8.8,
-      "vote_count": 68,
-      "popularity": 1379.0,
+      "vote_count": 69,
+      "popularity": 1384.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3500,7 +3500,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.701895"
+      "imported_at": "2027-01-01T19:21:58.956636"
     },
     {
       "id": 100176,
@@ -3517,7 +3517,7 @@
       "runtime": 90,
       "rating": 7.5,
       "vote_count": 65,
-      "popularity": 1367.0,
+      "popularity": 1368.0,
       "genres": [
         "Anime"
       ],
@@ -3532,7 +3532,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.654741"
+      "imported_at": "2027-01-01T19:21:58.894185"
     },
     {
       "id": 200985,
@@ -3566,7 +3566,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.704889"
+      "imported_at": "2027-01-01T19:21:58.960651"
     },
     {
       "id": 200248,
@@ -3583,7 +3583,7 @@
       "runtime": 75,
       "rating": 8.8,
       "vote_count": 59,
-      "popularity": 1195.0,
+      "popularity": 1196.0,
       "genres": [
         "Anime",
         "Mecha",
@@ -3602,7 +3602,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.687563"
+      "imported_at": "2027-01-01T19:21:58.937798"
     },
     {
       "id": 100708,
@@ -3634,7 +3634,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665091"
+      "imported_at": "2027-01-01T19:21:58.908561"
     },
     {
       "id": 201069,
@@ -3651,7 +3651,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 56,
-      "popularity": 1130.0,
+      "popularity": 1132.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3668,7 +3668,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.706447"
+      "imported_at": "2027-01-01T19:21:58.962709"
     },
     {
       "id": 200309,
@@ -3680,6 +3680,40 @@
       "overview": "استطاع رجل أن يهرب من سجون الاحتلال ولجأ إلى الغابات وبقي مختبئاً ومنقطعاً عن العالم لكن مصادفة غريبة تغير مسار حياة هذا الرجل إلى الأبد.",
       "poster": "https://cdn.spacetoongo.com/50403d69-7bed-4849-8154-dbb3c587b53b.jpg",
       "backdrop": "https://cdn.spacetoongo.com/1878c8ea-27fe-4679-8371-36b782451b0a.jpg",
+      "release_date": "2024-01-01",
+      "year": 2024,
+      "runtime": 75,
+      "rating": 8.8,
+      "vote_count": 54,
+      "popularity": 1093.0,
+      "genres": [
+        "Anime",
+        "Nostalgia",
+        "Spacetoon"
+      ],
+      "original_language": "ar",
+      "countries": [
+        "JP",
+        "AR"
+      ],
+      "studios": [],
+      "trailer_youtube_key": null,
+      "cast": [],
+      "featured": false,
+      "enabled": true,
+      "tmdb_url": null,
+      "imported_at": "2027-01-01T19:21:58.939849"
+    },
+    {
+      "id": 200307,
+      "type": "movie",
+      "adult": false,
+      "title": "مسرح الحياة",
+      "original_title": "مسرح الحياة",
+      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
+      "overview": "في زمنٍ بعيد، اشتدّت الحروب وأصبحت البلاد مخيفة وكان الأطفال الضحية الأولى التي لابد من مداوتِها والاهتمام بها.",
+      "poster": "https://cdn.spacetoongo.com/e7a6dd55-b0a0-465a-9792-957fc1a3a93e.jpg",
+      "backdrop": "https://cdn.spacetoongo.com/e2abcbaa-810f-428b-9e82-f531a2b0d5e0.jpg",
       "release_date": "2024-01-01",
       "year": 2024,
       "runtime": 75,
@@ -3702,41 +3736,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.689109"
-    },
-    {
-      "id": 200307,
-      "type": "movie",
-      "adult": false,
-      "title": "مسرح الحياة",
-      "original_title": "مسرح الحياة",
-      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
-      "overview": "في زمنٍ بعيد، اشتدّت الحروب وأصبحت البلاد مخيفة وكان الأطفال الضحية الأولى التي لابد من مداوتِها والاهتمام بها.",
-      "poster": "https://cdn.spacetoongo.com/e7a6dd55-b0a0-465a-9792-957fc1a3a93e.jpg",
-      "backdrop": "https://cdn.spacetoongo.com/e2abcbaa-810f-428b-9e82-f531a2b0d5e0.jpg",
-      "release_date": "2024-01-01",
-      "year": 2024,
-      "runtime": 75,
-      "rating": 8.8,
-      "vote_count": 54,
-      "popularity": 1087.0,
-      "genres": [
-        "Anime",
-        "Nostalgia",
-        "Spacetoon"
-      ],
-      "original_language": "ar",
-      "countries": [
-        "JP",
-        "AR"
-      ],
-      "studios": [],
-      "trailer_youtube_key": null,
-      "cast": [],
-      "featured": false,
-      "enabled": true,
-      "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.689098"
+      "imported_at": "2027-01-01T19:21:58.939834"
     },
     {
       "id": 100005,
@@ -3753,7 +3753,7 @@
       "runtime": 90,
       "rating": 7.2,
       "vote_count": 47,
-      "popularity": 1078.0,
+      "popularity": 1080.0,
       "genres": [
         "Anime"
       ],
@@ -3768,7 +3768,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.652139"
+      "imported_at": "2027-01-01T19:21:58.890734"
     },
     {
       "id": 402008569,
@@ -3784,8 +3784,8 @@
       "year": 2026,
       "runtime": 89,
       "rating": 8.8,
-      "vote_count": 47,
-      "popularity": 957.0,
+      "vote_count": 48,
+      "popularity": 961.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -3802,7 +3802,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.710410"
+      "imported_at": "2027-01-01T19:21:58.967926"
     },
     {
       "id": 200272,
@@ -3837,7 +3837,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.688196"
+      "imported_at": "2027-01-01T19:21:58.938643"
     },
     {
       "id": 200621,
@@ -3873,7 +3873,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.696172"
+      "imported_at": "2027-01-01T19:21:58.949154"
     },
     {
       "id": 200907,
@@ -3908,7 +3908,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.702120"
+      "imported_at": "2027-01-01T19:21:58.956941"
     },
     {
       "id": 200501,
@@ -3943,7 +3943,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.693147"
+      "imported_at": "2027-01-01T19:21:58.945257"
     },
     {
       "id": 100724,
@@ -3975,7 +3975,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665274"
+      "imported_at": "2027-01-01T19:21:58.908807"
     },
     {
       "id": 200903,
@@ -4009,7 +4009,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.702097"
+      "imported_at": "2027-01-01T19:21:58.956909"
     },
     {
       "id": 200667,
@@ -4044,7 +4044,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.697246"
+      "imported_at": "2027-01-01T19:21:58.950540"
     },
     {
       "id": 100277,
@@ -4076,7 +4076,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.656814"
+      "imported_at": "2027-01-01T19:21:58.896952"
     },
     {
       "id": 200305,
@@ -4093,7 +4093,7 @@
       "runtime": 75,
       "rating": 8.8,
       "vote_count": 33,
-      "popularity": 660.0,
+      "popularity": 661.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -4110,7 +4110,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.689088"
+      "imported_at": "2027-01-01T19:21:58.939821"
     },
     {
       "id": 200270,
@@ -4126,8 +4126,8 @@
       "year": 2024,
       "runtime": 75,
       "rating": 8.8,
-      "vote_count": 32,
-      "popularity": 659.0,
+      "vote_count": 33,
+      "popularity": 660.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -4145,7 +4145,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.688171"
+      "imported_at": "2027-01-01T19:21:58.938611"
     },
     {
       "id": 200271,
@@ -4162,7 +4162,7 @@
       "runtime": 75,
       "rating": 8.8,
       "vote_count": 32,
-      "popularity": 651.0,
+      "popularity": 652.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -4180,7 +4180,42 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.688183"
+      "imported_at": "2027-01-01T19:21:58.938627"
+    },
+    {
+      "id": 1506466853,
+      "type": "movie",
+      "adult": false,
+      "title": "كونان فيلم 14 | منطاد في قبضة المجهول",
+      "original_title": "كونان فيلم 14 | منطاد في قبضة المجهول",
+      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
+      "overview": "يتحول تحدي سرقة جوهرة على متن أكبر منطاد في العالم إلى أزمة رهائن مرعبة بعد انتشار ذعر بكتيريا قاتلة، مما يدفع كونان للتحالف مع خصمه اللدود \"كايتو كيد\" لإيقاف العقل المدبر وإنقاذ الجميع.",
+      "poster": "https://cdn.spacetoongo.com/5a09ab60-a4ae-40d5-ace4-463bf7af6ed9.jpg",
+      "backdrop": "https://cdn.spacetoongo.com/e467d386-0ab3-4400-8f50-66798a846c94.png",
+      "release_date": "2027-01-01",
+      "year": 2027,
+      "runtime": 98,
+      "rating": 8.8,
+      "vote_count": 31,
+      "popularity": 631.0,
+      "genres": [
+        "Anime",
+        "Mystery",
+        "Nostalgia",
+        "Spacetoon"
+      ],
+      "original_language": "ar",
+      "countries": [
+        "JP",
+        "AR"
+      ],
+      "studios": [],
+      "trailer_youtube_key": null,
+      "cast": [],
+      "featured": true,
+      "enabled": true,
+      "tmdb_url": null,
+      "imported_at": "2027-01-01T19:21:58.967998"
     },
     {
       "id": 100237,
@@ -4197,7 +4232,7 @@
       "runtime": 90,
       "rating": 7.3,
       "vote_count": 24,
-      "popularity": 621.0,
+      "popularity": 622.0,
       "genres": [
         "Anime"
       ],
@@ -4212,7 +4247,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.656131"
+      "imported_at": "2027-01-01T19:21:58.896079"
     },
     {
       "id": 200963,
@@ -4229,7 +4264,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 28,
-      "popularity": 569.0,
+      "popularity": 571.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -4246,7 +4281,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.704527"
+      "imported_at": "2027-01-01T19:21:58.960196"
     },
     {
       "id": 200991,
@@ -4280,7 +4315,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.705003"
+      "imported_at": "2027-01-01T19:21:58.960807"
     },
     {
       "id": 200883,
@@ -4297,7 +4332,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 25,
-      "popularity": 486.0,
+      "popularity": 490.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -4315,7 +4350,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.701617"
+      "imported_at": "2027-01-01T19:21:58.956280"
     },
     {
       "id": 100740,
@@ -4347,7 +4382,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665321"
+      "imported_at": "2027-01-01T19:21:58.908873"
     },
     {
       "id": 100790,
@@ -4379,7 +4414,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665925"
+      "imported_at": "2027-01-01T19:21:58.909350"
     },
     {
       "id": 200499,
@@ -4413,7 +4448,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.693135"
+      "imported_at": "2027-01-01T19:21:58.945243"
     },
     {
       "id": 200797,
@@ -4430,7 +4465,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 25,
-      "popularity": 456.0,
+      "popularity": 457.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -4447,7 +4482,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.699893"
+      "imported_at": "2027-01-01T19:21:58.954016"
     },
     {
       "id": 200893,
@@ -4482,7 +4517,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.701883"
+      "imported_at": "2027-01-01T19:21:58.956621"
     },
     {
       "id": 200503,
@@ -4499,7 +4534,7 @@
       "runtime": 90,
       "rating": 8.8,
       "vote_count": 25,
-      "popularity": 426.0,
+      "popularity": 427.0,
       "genres": [
         "Anime",
         "Nostalgia",
@@ -4516,7 +4551,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.693158"
+      "imported_at": "2027-01-01T19:21:58.945274"
     },
     {
       "id": 100786,
@@ -4548,7 +4583,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665912"
+      "imported_at": "2027-01-01T19:21:58.909333"
     },
     {
       "id": 100774,
@@ -4580,7 +4615,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665822"
+      "imported_at": "2027-01-01T19:21:58.909208"
     },
     {
       "id": 200577,
@@ -4617,7 +4652,44 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.695237"
+      "imported_at": "2027-01-01T19:21:58.947949"
+    },
+    {
+      "id": 200557,
+      "type": "movie",
+      "adult": false,
+      "title": "إنشانتيمالز: العثور على الوطن",
+      "original_title": "إنشانتيمالز: العثور على الوطن",
+      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
+      "overview": "تتحضر فتيات الإنشانتمالز للاحتفال الربيع في وندروود \nويدعون باتر وفلاب للاشتراك في الحفل لكن اختفاء فلاب المفاجىء يغير مجرى الأحداث.",
+      "poster": "https://cdn.spacetoongo.com/1e612e81-d1d7-4540-a7a1-6f8bb064b069.jpg",
+      "backdrop": "https://cdn.spacetoongo.com/52765e2d-6cfd-4f80-adbf-b790bade1305.jpg",
+      "release_date": "2024-01-01",
+      "year": 2024,
+      "runtime": 90,
+      "rating": 8.8,
+      "vote_count": 25,
+      "popularity": 324.0,
+      "genres": [
+        "Adventure",
+        "Anime",
+        "Drama",
+        "Nostalgia",
+        "Shojo",
+        "Spacetoon"
+      ],
+      "original_language": "ar",
+      "countries": [
+        "JP",
+        "AR"
+      ],
+      "studios": [],
+      "trailer_youtube_key": null,
+      "cast": [],
+      "featured": false,
+      "enabled": true,
+      "tmdb_url": null,
+      "imported_at": "2027-01-01T19:21:58.947548"
     },
     {
       "id": 200583,
@@ -4654,44 +4726,7 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.695251"
-    },
-    {
-      "id": 200557,
-      "type": "movie",
-      "adult": false,
-      "title": "إنشانتيمالز: العثور على الوطن",
-      "original_title": "إنشانتيمالز: العثور على الوطن",
-      "tagline": "من أعمال سبيستون غو المميزة - كوكب أفلام",
-      "overview": "تتحضر فتيات الإنشانتمالز للاحتفال الربيع في وندروود \nويدعون باتر وفلاب للاشتراك في الحفل لكن اختفاء فلاب المفاجىء يغير مجرى الأحداث.",
-      "poster": "https://cdn.spacetoongo.com/1e612e81-d1d7-4540-a7a1-6f8bb064b069.jpg",
-      "backdrop": "https://cdn.spacetoongo.com/52765e2d-6cfd-4f80-adbf-b790bade1305.jpg",
-      "release_date": "2024-01-01",
-      "year": 2024,
-      "runtime": 90,
-      "rating": 8.8,
-      "vote_count": 25,
-      "popularity": 322.0,
-      "genres": [
-        "Adventure",
-        "Anime",
-        "Drama",
-        "Nostalgia",
-        "Shojo",
-        "Spacetoon"
-      ],
-      "original_language": "ar",
-      "countries": [
-        "JP",
-        "AR"
-      ],
-      "studios": [],
-      "trailer_youtube_key": null,
-      "cast": [],
-      "featured": false,
-      "enabled": true,
-      "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.694933"
+      "imported_at": "2027-01-01T19:21:58.947972"
     },
     {
       "id": 100736,
@@ -4723,8 +4758,8 @@
       "featured": false,
       "enabled": true,
       "tmdb_url": null,
-      "imported_at": "2027-01-01T05:00:15.665309"
+      "imported_at": "2027-01-01T19:21:58.908856"
     }
   ],
-  "updated_at": "2027-01-01T05:00:15.890703"
+  "updated_at": "2027-01-01T19:21:59.361136"
 }
